@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Appointment • WellSpring Family Clinic</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="appointment">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="index.html" class="logo">WellSpring<span>Clinic</span></a>
+        <p class="tagline">Family-first, community care</p>
+      </div>
+      <nav aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu">Menu</button>
+        <ul id="primary-menu" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a class="active" href="appointment.html">Appointment</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content reveal">
+    <h1>Appointment Request</h1>
+    <p class="lead">Fill in the form below. We’ll contact you to confirm a time.</p>
+
+    <form id="appointment-form" class="form card" novalidate>
+      <div class="form-row">
+        <label for="name">Full Name</label>
+        <input id="name" name="name" required placeholder="Jane Citizen"/>
+      </div>
+
+      <div class="form-row two-col">
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com"/>
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="tel" required placeholder="04xx xxx xxx"/>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="date">Preferred Date</label>
+        <input id="date" name="date" type="date" required />
+      </div>
+
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Briefly describe your request"></textarea>
+      </div>
+
+      <button class="btn" type="submit">Send Request</button>
+      <p class="muted">This form can send emails using EmailJS (no server). If not configured, your mail app will open.</p>
+    </form>
+
+    <div id="appointment-status" class="result card" role="status" aria-live="polite"></div>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 WellSpring Family Clinic • 123 Community Rd, Melbourne • (03) 9000 0000</p>
+      <p><a href="mailto:hellypatel2122@gmail.com">hellypatel2122@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Load JS at the end -->
+  <script src="script.js"></script>
+</body>
+</html>
